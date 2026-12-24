@@ -133,6 +133,7 @@ class ContextMenuActionProvider(
             ctx, null, MaterialR.attr.materialButtonOutlinedStyle
         ).apply {
             text = action.title
+            setSingleLine(true)
             if (action.icon != -1) {
                 setIconResource(action.icon)
             }
