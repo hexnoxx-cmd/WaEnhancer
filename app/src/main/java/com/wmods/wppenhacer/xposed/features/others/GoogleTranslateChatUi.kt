@@ -456,7 +456,7 @@ internal class GoogleTranslateChatUi(
         val original = renderedViews[view]?.original ?: android.text.SpannedString(view.text)
         if (original.toString().trim() == translation.trim()) return
         val output =
-            SpannableStringBuilder(original).append("\n\nGoogle Translate\n").append(translation)
+            SpannableStringBuilder(original).append("\n\n").append(translation)
         renderedViews[view] = Rendered(original, output.toString())
         view.text = output
     }
